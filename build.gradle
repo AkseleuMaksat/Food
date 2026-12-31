@@ -64,6 +64,8 @@ dependencies {
 
 tasks.named('test') {
     useJUnitPlatform()
+    // Docker 29+ rejects the old API version that Testcontainers asks for by default
+    systemProperty 'api.version', '1.44'
     finalizedBy jacocoTestReport
 }
 

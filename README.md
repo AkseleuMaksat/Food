@@ -46,7 +46,7 @@ The project follows a classic layered architecture to ensure separation of conce
     -   `USER`: View details.
     -   `ADMIN`: Full access to manage resources.
 -   **Database Migrations**: specific SQL changesets managed via Liquibase (`src/main/resources/db/changelog`).
--   **Automated Testing**: Service layer is covered by unit tests with ~80% coverage.
+-   **Automated Testing**: Service layer is covered by unit tests with 74% line coverage (JaCoCo).
 
 ---
 
