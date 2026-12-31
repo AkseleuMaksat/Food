@@ -21,7 +21,7 @@ The system is built to be production-ready with database migrations, automated t
 ## 🛠️ Technology Stack
 
 - **Language**: Java 21
-- **Framework**: Spring Boot 3.4.2
+- **Framework**: Spring Boot 3.3.5
 - **Database**: PostgreSQL
 - **Migration**: Liquibase
 - **Security**: Spring Security (RBAC)
@@ -70,12 +70,12 @@ The project follows a classic layered architecture to ensure separation of conce
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/your-username/bitlab-food.git
-    cd bitlab-food
+    git clone https://github.com/AkseleuMaksat/Food.git
+    cd Food
     ```
 
 2.  **Configure Database**
-    Update `src/main/resources/application.properties` (or `application.yaml`) with your database credentials if they differ from the defaults.
+    Update `src/main/resources/application.yml` with your database credentials if they differ from the defaults.
 
 3.  **Run with Gradle**
     ```bash
